@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Trishia</title>
+    <link rel="stylesheet" href="stylesAbout.css">
+
+    <link rel="about" href="index2.html">
+</head>
+
+<body>
+     <header>
+        <nav>
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="login.html">Trishia.</a>
+                </div>
+                <label for="check" class="checkbox">
+                    <i class="ri-menu-line"></i>
+                </label>
+                <input type="checkbox" name="check" id="check">
+                <ul>
+                    <li><a href="index2.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="project.html">Projects</a></li>
+                    <li><a href="labs.html">Labs</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="section-container about-container">
+            <div class="content about-content">
+                <h2 class="title">About <span>Me</span></h2>
+                <p class="description">
+                Hi! I'm Trishia, an aspiring Web Developer and currently a first-year BSIT student. I have a strong passion for creating responsive and user-friendly websites. I am building my foundation in HTML, CSS, and JavaScript while exploring backend logic with Python and Java. I strive to blend creativity with code to bring ideas to life. 
+                </p>
+                <p class="description">
+                When I'm not coding, I enjoy exploring new technologies, reading books, and designing digital art.
+                </p>
+                <div class="action-btn">
+                <a href="gabica_resume.pdf" target="_blank" class="btn">Download CV</a>
+                <a href="contact.html" class="btn btn-primary">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="about-image">
+                <img src="image2.png" alt="Trishia's Photo" />
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <script>
+    // This forces an immediate redirect if not logged in
+    if (!checkLoginState()) {
+        window.location.href = 'login.html'; 
+    }
+    </script>
+    
+</body>
+</html>

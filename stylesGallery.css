@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap');
+
+
+:root {
+    --primary-color: #ff79c7;
+    --primary-color-dark: #f551a8;
+    --secondary-color: #ca8a04;
+    --text-dark: #000000;
+    --text-light: #151515;
+    --extra-light: #faf5ff;
+    --max-width: 1200px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+.checkbox {
+    display: none;
+}
+
+.checkbox i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+/* 🌟 BACKGROUND IMAGE ADDED HERE 🌟 */
+body {
+    font-family: "Poppins", sans-serif;
+    background-image: url("bgimage.jpg"); /* change to .png if needed */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+nav {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, 0.15); /* light transparent */
+    backdrop-filter: blur(5px); /* frosted glass effect */
+    z-index: 99;
+}
+.nav-content {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 1.2rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #c63dc1, #5a2d01);
+    
+    background-size: 200% auto;
+    
+    /* 3. Clip the background to the text */
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+    /* 4. Make text transparent */
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    
+    /* 5. Set the transition speed (smoothness) */
+    transition: background-position 0.5s ease, transform 0.3s ease;
+}
+
+.logo a:hover {
+    background-position: right center;
+    
+    /* Slight zoom effect */
+    transform: scale(1.1) rotate(2deg);
+}
+
+nav .checkbox {
+    display: none;
+}
+
+nav input {
+    display: none;
+}
+
+nav .checkbox i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    transition: left 0.3s;
+}
+
+ul li a {
+    padding: 0.5rem 1rem;
+    border: 2px solid transparent;
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--text-dark);
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+
+
+ul li a:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+ul li a.active {
+    transform: translateY(-1px);
+    background-color: var(--primary-color);
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ⬇ Optional transparent section background (recommended) */
+.section {
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(3px);
+}
+
+.section-container {
+    min-height: 100vh;
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.subtitle {
+    letter-spacing: 2px;
+    color: var(--text-light);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: var(--text-dark);
+    font-weight: 400;
+    line-height: 3rem;
+    margin-bottom: 1rem;
+}
+
+.title span {
+    font-weight: 600;
+}
+
+.description {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    line-height: 1.5rem;
+}
+
+.action-btn {
+    display: flex;
+    gap: 1rem;
+}
+
+.action-btn button {
+    padding: 1rem 2rem;
+    border: 2px solid var(--primary-color);
+    outline: none;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+
+
+
+/* Gallery Cards Layout */
+.gallery-flip-container {
+    margin-top: 150px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    justify-content: center;
+    padding: 0 2rem;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Card Styling */
+.gallery-flip-card {
+    width: 280px;
+    height: 240px;
+    perspective: 1000px;
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    background-color: var(--extra-light);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
+}
+
+/* Add tilt effect with bounce */
+.gallery-flip-card:hover {
+    transform: scale(1.05) translateY(-10px); /* Floating effect on hover */
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+    animation: bounceCard 0.5s ease; /* Bounce effect on hover */
+}
+
+/* Hover animation for 3D effect */
+@keyframes bounceCard {
+    0% {
+        transform: translateY(-10px) rotateX(0) rotateY(0);
+    }
+    50% {
+        transform: translateY(-15px) rotateX(5deg) rotateY(5deg);
+    }
+    100% {
+        transform: translateY(0) rotateX(0) rotateY(0);
+    }
+}
+
+/* Inner structure of the card */
+.gallery-inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+    transform-style: preserve-3d;
+    position: relative;
+}
+
+/* Flip effect on hover */
+.gallery-flip-card:hover .gallery-inner {
+    transform: rotateY(10deg) rotateX(10deg); /* 3D tilt effect on hover */
+}
+
+/* Front of the card (Image) */
+.gallery-front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    overflow: hidden;
+    animation: fadeIn 0.5s ease; /* Fade-in effect for the image */
+}
+
+.gallery-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 18px;
+    transition: transform 0.3s ease; /* Adding zoom effect */
+}
+
+/* Fade In animation for image */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Hover zoom effect on image */
+.gallery-flip-card:hover .gallery-front img {
+    transform: scale(1.1); /* Slight zoom effect on hover */
+}
+
+/* Back of the card (Text) */
+.gallery-back {
+    background: linear-gradient(135deg, #5e0866, #1d1fbd);
+    color: #fff;
+    transform: rotateY(180deg);
+    padding: 1.5rem;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    animation: bounceText 0.6s ease; /* Adding bounce effect for text */
+}
+
+/* Floating in animation for text */
+.gallery-flip-card:hover .gallery-back {
+    opacity: 1;
+    transform: translateY(0);
+    animation: rollDownMessage 0.5s forwards, bounceText 0.6s ease;
+}
+
+/* Roll-down effect for text */
+@keyframes rollDownMessage {
+    0% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Bounce in effect for text */
+@keyframes bounceText {
+    0% {
+        transform: translateY(20px);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Text Styling */
+.gallery-back h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.gallery-back p {
+    font-size: 1rem;
+}
+
+/* Hover glow effect */
+.gallery-flip-card:hover .gallery-front {
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.5); /* Glow effect on image */
+}

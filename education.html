@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education</title>
+    <link rel="stylesheet" href="styleEdu.css">
+    <link rel="stylesheet" href="styles2.css">
+   
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="login.html">Trishia.</a>
+                </div>
+                <label for="check" class="checkbox">
+                    <i class="ri-menu-line"></i>
+                </label>
+                <input type="checkbox" name="check" id="check">
+                <ul>
+                    <li><a href="index2.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="education.html" class="active">Education</a></li>
+                    <li><a href="project.html">Projects</a></li>
+                    <li><a href="labs.html">Labs</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+    <section id="education" class="edu-section">
+    <h2 class="edu-title">Education</h2>
+
+    <div class="edu-cards">
+
+        <!-- CARD 1 -->
+        <div class="edu-card">
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p class="edu-year">2025 - Present</p>
+            <p class="edu-desc">
+               Currently a first-year student at Caraga State University - Cabadbaran Campus. Building a strong foundation in IT fundamentals, software development, and web technologies.
+            </p>
+
+            <div class="edu-icons">
+                <i class="ri-book-open-line"></i>
+                <i class="ri-terminal-line"></i>
+                <i class="ri-macbook-line"></i>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="edu-card">
+            <h3>Senior High School - STEM</h3>
+            <p class="edu-year">2023 - 2025</p>
+            <p class="edu-desc">
+                Graduated under the Science, Technology, Engineering, and Mathematics (STEM) strand at Cabadbaran City National High School - Senior High School. Built a solid foundation in calculus, physics, and scientific research.
+            </p>
+
+            <div class="edu-icons">
+                <i class="ri-code-s-slash-line"></i>
+                <i class="ri-layout-4-line"></i>
+                <i class="ri-device-line"></i>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="edu-card">
+            <h3>Junior High School</h3>
+            <p class="edu-year">2019 - 2023</p>
+            <p class="edu-desc">
+                Completed Junior High School at Northern Mindanao Colleges Inc. Graduated with high honors and built strong academic foundations.
+            </p>
+
+            <div class="edu-icons">
+                <i class="ri-award-line"></i>
+                <i class="ri-pencil-ruler-2-line"></i>
+                <i class="ri-brain-line"></i>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="edu-card">
+            <h3>Elementary School</h3>
+            <p class="edu-year">2013 - 2019</p>
+            <p class="edu-desc">
+                Graduated from La Union Elementary School. Established fundamental skills and developed a strong passion for learning.
+            </p>
+
+            <div class="edu-icons">
+                <i class="ri-sun-line"></i>
+                <i class="ri-book-2-line"></i>
+                <i class="ri-pencil-line"></i>
+            </div>
+        </div>
+
+    </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+    <script>
+    // This forces an immediate redirect if not logged in
+    if (!checkLoginState()) {
+        window.location.href = 'login.html'; 
+    }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,83 @@
+body {
+    padding: 20px;
+    font-family: "Lexend", sans-serif;
+}
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-top: 10px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+.bold-label {   
+    font-weight: bold;
+    font-size: 17px;
+}
+#name, #email, #position, #message {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 1px;
+}
+.radio-group {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.radio-group label {
+    font-size: 16px;
+    margin-right: 25px;
+}
+input[type="radio"] {
+    transform: scale(1.5);
+    margin-right: 6px;
+}
+.container {
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+    background-color: rgb(244, 251, 255);
+    box-shadow:  1px 2px 8px rgb(170, 170, 170);
+}
+button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+}
+input:focus, 
+textarea:focus {
+    border-color: rgb(227, 0, 0);
+    outline: none;
+}
+input:invalid,
+select:invalid,
+textarea:invalid {
+    border-color: rgb(227, 0, 0);
+}
+.radio-group input[type="radio"]:checked {
+    background-color: green;
+    border-color: green;
+    box-shadow: 0 0 5px rgba(0, 128, 0, 0.5);
+}
+.radio-group input[type="radio"]:checked + label {
+    color: green;
+}
+input:valid,
+select:valid,
+textarea:valid {
+    border-color: green;
+}
+input:first-of-type {
+    border-radius: 5px;
+}
+button:hover {
+    background-color: rgb(0, 63, 0);
+}

@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap');
+
+
+:root {
+    --primary-color: #ff79c7;
+    --primary-color-dark: #f551a8;
+    --secondary-color: #ca8a04;
+    --text-dark: #000000;
+    --text-light: #151515;
+    --extra-light: #faf5ff;
+    --max-width: 1200px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+.checkbox i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+/* GLOBAL STYLES (FROM styles2.css) */
+body {
+    font-family: "Poppins", sans-serif;
+    background-image: url("bgimage.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+nav {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    z-index: 99;
+}
+.nav-content {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 1.2rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #c63dc1, #5a2d01);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    transition: background-position 0.5s ease, transform 0.3s ease;
+}
+
+.logo a:hover {
+    background-position: right center;
+    transform: scale(1.1) rotate(2deg);
+}
+
+nav .checkbox {
+    display: none; 
+}
+
+nav input {
+    display: none; 
+}
+
+
+/* Nav links styling */
+ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    transition: left 0.3s;
+}
+
+ul li a {
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+ul li a:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+ul li a.active {
+    transform: translateY(-1px);
+    background-color: var(--primary-color);
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ================================================= */
+/* LABS GRID STYLE */
+/* ================================================= */
+
+.labs-section {
+    min-height: 100vh;
+    max-width: var(--max-width);
+    margin: auto;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.lab-container {
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 2rem;
+    justify-content: center;
+    padding: 0 1rem; 
+    max-width: var(--max-width);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Card Style*/
+.lab-card {
+    background: linear-gradient(135deg, #c63dc1, #5a2d01); 
+    color: whitesmoke; 
+    border-radius: 18px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex; 
+    flex-direction: column;
+}
+
+.lab-card:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.lab-title {
+    font-size: 1.5rem;
+    font-weight: 700; 
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+}
+
+.lab-description {
+    font-size: 1rem;
+    line-height: 1.4;
+    flex-grow: 1; 
+    margin-bottom: 1.5rem;
+}
+
+/* Button Wrapper */
+.lab-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: auto; 
+}
+
+/* Button Styling */
+.action-btn-demo,
+.action-btn-code {
+    padding: 0.7rem 1rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s, color 0.3s;
+    flex-grow: 1; 
+}
+
+.action-btn-demo {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: 2px solid var(--primary-color);
+    box-shadow: 0 4px 15px rgba(246, 85, 163, 0.3); 
+}
+
+.action-btn-demo:hover {
+    background-color: var(--primary-color-dark);
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(246, 85, 163, 0.4);
+}
+
+.action-btn-code {
+    background-color: transparent;
+    color: #ffffff; 
+    border: 2px solid #ffffff; 
+}
+
+.action-btn-code:hover {
+    background-color: #ffffff;
+    color: var(--primary-color-dark);
+    border-color: #ffffff;
+    transform: scale(1.03);
+}
+
+/* --- RESPONSIVENESS (ADDED) --- */
+
+@media (width < 750px) {
+    /* 1. Mobile Navigation Logic (Consistent with other pages) */
+    nav .checkbox {
+        display: block;
+    }
+
+    ul {
+        position: absolute;
+        width: 100%;
+        height: calc(100vh - 85px);
+        left: -100%;
+        top: 85px;
+        background-color: var(--extra-light);
+        flex-direction: column;
+        justify-content: center;
+        gap: 3rem;
+    }
+
+    nav #check:checked ~ ul {
+        left: 0;
+    }
+
+    ul li a {
+        font-size: 1.25rem;
+    }
+
+    /* 2. Labs Content Adjustments */
+    .labs-section {
+        padding-top: 5rem; /* Reduce top padding for mobile */
+    }
+
+    .lab-title-main {
+        font-size: 2rem; /* Reduce title size on small screens */
+        margin-bottom: 2rem;
+    }
+
+    .lab-card {
+        width: 90%; /* Make card wider on small screens to fill space */
+        max-width: 400px;
+        padding: 1.5rem; /* Reduce card padding */
+    }
+
+    .lab-title {
+        font-size: 1.3rem;
+    }
+    
+    .lab-description {
+        font-size: 0.9rem;
+    }
+    
+    .lab-actions {
+        flex-direction: column; /* Stack buttons vertically on mobile */
+    }
+}

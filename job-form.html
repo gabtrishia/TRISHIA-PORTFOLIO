@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="jform-styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Job Application Form</h1>
+        <form>
+            <label for="name" class="bold-label">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required><br>
+
+            <label for="email" class="bold-label">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required><br>
+
+            <label for="position" class="bold-label">Position:</label><br>
+            <select id="position" name="position" required>
+                <option value="" disabled selected>Select a position</option>
+                <option value="designer">Designer</option>
+                <option value="developer">Developer</option>
+                <option value="manager">Manager</option>
+            </select>
+
+            <fieldset class="radio-group">
+                <legend>Availability</legend>
+                <input type="radio" name="availability" value="full-time" required>
+                <label for="full-time">Full-Time</label>
+                <input type="radio" name="availability" value="part-time" required>
+                <label for="part-time">Part-Time</label>
+            </fieldset>
+
+            <label for="message" class="bold-label">Why do you want this job?</label><br>
+            <textarea id="message" name="motivation" rows="5" placeholder="Write your motivation" required></textarea><br>
+            
+            <button type="submit" id="submit">Submit Application</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-X-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trishia</title>
+    <link rel="stylesheet" href="styles2.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="login.html" id="logo-link">Trishia.</a> 
+                </div>
+                <label for="check" class="checkbox">
+                    <i class="ri-menu-line"></i>
+                </label>
+                <input type="checkbox" name="check" id="check">
+                
+                <ul id="nav-links">
+                    </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="section">
+        <div class="section-container">
+            <div class="content">
+                <p class="subtitle">HELLO</p>
+                <h1 class="title">I'm <span>Trishia <br />a</span> BSIT Student</h1>
+                <p class="description">Welcome to my corner of the web. With a passion for technology and coding. Here, I share my experiences, projects, explore new ideas, and showcase the skills I’m developing along the way. Take a look around and see what I’ve been working on!</p>
+                <div class="action-btn">
+                    <a href="contact.html">
+                        <button class="contact">Contact Me</button>
+                    </a>
+                    <a href="Project.html">
+                        <button class="see-projects">See My Projects</button>
+                    </a>
+                </div>
+            </div>
+            <div class="image">
+                <img src="prof_image.png" alt="Profile Image">
+            </div>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+    
+    <script>
+        // checkLoginState() is defined in script.js
+        if (!checkLoginState()) {
+            // Redirects to the login page if the user is NOT logged in
+            window.location.href = 'login.html'; 
+        }
+    </script>
+  
+</body>
+</html>

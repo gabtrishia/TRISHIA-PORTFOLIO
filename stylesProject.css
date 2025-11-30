@@ -1,0 +1,445 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap');
+
+
+:root {
+    --primary-color: #ff79c7;
+    --primary-color-dark: #f551a8;
+    --secondary-color: #ca8a04;
+    --text-dark: #000000;
+    --text-light: #151515;
+    --extra-light: #faf5ff;
+    --max-width: 1200px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+.checkbox {
+    display: none;
+}
+
+.checkbox i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+/* BACKGROUND IMAGE ADDED HERE */
+body {
+    font-family: "Poppins", sans-serif;
+    background-image: url("bgimage.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;        /* Forces body to be at least as tall as the screen */
+    display: flex;            /* Enables flexible layout */
+    flex-direction: column;   /* Stacks content vertically */
+    justify-content: center;  /* Centers the content vertically */
+    padding-top: 5rem;        /* Pushes the optical center down to clear the Navbar */
+}
+
+nav {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, 0.15); /* light transparent */
+    backdrop-filter: blur(5px); /* frosted glass effect */
+    z-index: 99;
+}
+.nav-content {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 1.2rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #c63dc1, #5a2d01);
+    
+    background-size: 200% auto;
+    
+    /* 3. Clip the background to the text */
+    -webkit-background-clip: text;
+    background-clip: text;
+    
+    /* 4. Make text transparent */
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    
+    /* 5. Set the transition speed (smoothness) */
+    transition: background-position 0.5s ease, transform 0.3s ease;
+}
+
+.logo a:hover {
+    background-position: right center;
+    
+    /* Slight zoom effect */
+    transform: scale(1.1) rotate(2deg);
+}
+
+nav .checkbox {
+    display: none;
+}
+
+nav input {
+    display: none;
+}
+
+nav .checkbox i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    transition: left 0.3s;
+}
+
+ul li a {
+    padding: 0.5rem 1rem;
+    border: 2px solid transparent;
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--text-dark);
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+
+ul li a:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+ul li a.active {
+    transform: translateY(-1px);
+    background-color: var(--primary-color);
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ⬇ Optional transparent section background (recommended) */
+.section {
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(3px);
+}
+
+.section-container {
+    min-height: 100vh;
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.subtitle {
+    letter-spacing: 2px;
+    color: var(--text-light);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: var(--text-dark);
+    font-weight: 400;
+    line-height: 3rem;
+    margin-bottom: 1rem;
+}
+
+.title span {
+    font-weight: 600;
+}
+
+.description {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    line-height: 1.5rem;
+}
+
+.action-btn {
+    display: flex;
+    gap: 1rem;
+}
+
+.action-btn button {
+    padding: 1rem 2rem;
+    border: 2px solid var(--primary-color);
+    outline: none;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.contact {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+}
+
+.contact:hover {
+    background-color: var(--primary-color-dark);
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4);
+    transform: translateY(-3px);
+}
+
+.contact:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+}
+
+.see-projects {
+    background-color: transparent;
+    color: var(--primary-color);
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.2);
+    animation: pulse 2s infinite;
+}
+
+.see-projects:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4);
+    transform: translateY(-3px);
+}
+
+.see-projects:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.2);
+}
+/* =============================
+   PROJECTS CARD SECTION
+============================= */
+
+.proj-section {
+    padding: 2rem 1rem;
+    text-align: center;
+    width: 100%; /* Ensures the section spans the full width */
+
+}
+
+.proj-title {
+    font-size: 2.8rem;
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 6rem;
+}
+
+.proj-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+/* Card Wrapper */
+.proj-card {
+    width: 320px;
+    height: 260px;
+    perspective: 1000px;
+}
+
+/* Inner flip object */
+.proj-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform .8s ease;
+    transform-style: preserve-3d;
+}
+
+.proj-card:hover .proj-inner {
+    transform: rotateY(180deg);
+}
+
+/* FRONT & BACK CARD */
+.proj-front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+    padding: 1.5rem;
+    backface-visibility: hidden;
+
+    background: linear-gradient(135deg, #c63dc1, #5a2d01);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .4);
+    color: #fff;
+}
+
+.proj-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+    padding: 1.5rem;
+    backface-visibility: hidden;
+
+    background: linear-gradient(135deg, #9d33b0, #5e11da);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .4);
+    color: #fff;
+}
+
+/* Glow circle background */
+.proj-front::before,
+.proj-back::before {
+    content: "";
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 140px;
+    height: 140px;
+    background: rgba(255, 255, 255, 0.1);
+    filter: blur(20px);
+    border-radius: 50%;
+}
+
+/* FRONT SIDE */
+.proj-front .proj-tag {
+    display: inline-block;
+    padding: 0.25rem .7rem;
+    background: rgba(255,255,255,0.2);
+    border-radius: 6px;
+    font-size: .75rem;
+    font-weight: 600;
+    margin-bottom: .8rem;
+}
+
+.proj-front h3 {
+    font-size: 1.3rem;
+    margin-bottom: .4rem;
+}
+
+.proj-front p {
+    font-size: .9rem;
+    opacity: .9;
+    margin-bottom: 1rem;
+}
+
+/* Tech badges */
+.tech-badges {
+    display: flex;
+    gap: .5rem;
+    flex-wrap: wrap;
+}
+
+.tech-badges span {
+    background: rgba(255,255,255,0.18);
+    padding: .35rem .75rem;
+    border-radius: 6px;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+/* BACK SIDE */
+.proj-back {
+    transform: rotateY(180deg);
+    text-align: left;
+}
+
+.proj-back h3 {
+    font-size: 1.3rem;
+    margin-bottom: .5rem;
+}
+
+.proj-back p {
+    font-size: .9rem;
+    opacity: .9;
+    margin-bottom: 1.2rem;
+}
+
+.proj-btn {
+    display: inline-block;
+    padding: .6rem 1.1rem;
+    background: rgba(255,255,255,0.25);
+    color: #fff;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.proj-btn:hover {
+    background: rgba(255,255,255,0.4);
+}
+
+/* --- RESPONSIVENESS (Mobile Navigation Fixes) --- */
+
+@media (width < 750px) {
+    /* 1. Mobile Navigation Logic */
+    nav .checkbox {
+        display: block;
+    }
+
+    ul {
+        position: absolute;
+        width: 100%;
+        height: calc(100vh - 85px);
+        left: -100%;
+        top: 85px;
+        background-color: var(--extra-light);
+        flex-direction: column;
+        justify-content: center;
+        gap: 3rem;
+    }
+
+    nav #check:checked ~ ul {
+        left: 0;
+    }
+
+    ul li a {
+        font-size: 1.25rem;
+    }
+
+    ul li:first-child a {
+        color: var(--primary-color);
+        font-weight: 700;
+    }
+
+    /* 2. Project Section Adjustments (Keep Flip, but make cards fluid) */
+    .proj-section {
+        padding-top: 5rem;
+    }
+
+    .proj-title {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .proj-card {
+        width: 90%; 
+        max-width: 400px;
+        /* Keep height fixed for flip effect */
+        height: 380px; 
+    }
+}

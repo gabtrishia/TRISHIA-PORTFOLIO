@@ -1,0 +1,455 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap');
+
+:root {
+    --primary-color: #ff79c7;
+    --primary-color-dark: #f551a8;
+    --secondary-color: #ca8a04;
+    --text-dark: #000000;
+    --text-light: #151515;
+    --extra-light: #faf5ff;
+    --max-width: 1200px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-image: url("bgimage.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    /* Fallback color if image fails */
+    background-color: #f3f3f3; 
+}
+
+/* NAVIGATION */
+nav {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    z-index: 99;
+}
+
+.nav-content {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 1.2rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #c63dc1, #5a2d01);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    transition: background-position 0.5s ease, transform 0.3s ease;
+}
+
+.logo a:hover {
+    background-position: right center;
+    transform: scale(1.1) rotate(2deg);
+}
+
+nav .checkbox {
+    display: none;
+}
+
+nav input {
+    display: none;
+}
+
+nav .checkbox i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    transition: left 0.3s;
+}
+
+ul li a {
+    padding: 0.5rem 1rem;
+    border: 2px solid transparent;
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--text-dark);
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+ul li a:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* MAIN LAYOUT STRUCTURE (This was missing in your screenshot) */
+.section-container {
+    min-height: 100vh;
+    max-width: var(--max-width);
+    margin: auto;
+    /* The 6rem padding-top pushes content down so it's not hidden by Nav */
+    padding: 6rem 1rem 1rem 1rem;
+    display: grid;
+    /* This creates the side-by-side layout */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+    align-items: center; 
+    align-content: center;
+}
+
+/* LEFT SIDE TEXT CONTENT */
+.content {
+    height: auto;
+    padding: 3rem;
+    /* Purple Gradient Card Style */
+    background: linear-gradient(135deg, #c63dc1, #5a2d01);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: whitesmoke;
+}
+
+.subtitle {
+    letter-spacing: 2px;
+    color: whitesmoke;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: var(--text-dark); /* Changed to whitesmoke to be visible on dark bg */
+    font-weight: 400;
+    line-height: 3rem;
+    margin-bottom: 1rem;
+}
+
+.title span {
+    font-weight: 600;
+}
+
+.description {
+    color: whitesmoke;
+    margin-bottom: 2rem;
+    line-height: 1.5rem;
+}
+
+/* BUTTONS */
+.action-btn {
+    display: flex;
+    gap: 1rem;
+}
+
+.action-btn button, .contact-btn {
+    padding: 1rem 2rem;
+    border: 2px solid var(--primary-color);
+    outline: none;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+    border: 2px solid var(--primary-color);
+}
+
+.contact:hover {
+    background-color: var(--primary-color-dark);
+    transform: translateY(-3px);
+}
+
+.see-projects {
+    display: inline-block;
+    padding: 1rem 2rem;
+    font-weight: 600;
+    border-radius: 10px;
+    border: 2px solid var(--primary-color);
+    cursor: pointer;
+    text-decoration: none;      
+    color: whitesmoke;
+    text-align: center;
+    transition: all 0.3s ease;
+    animation: pulseGlow 2s infinite;
+}
+
+.see-projects:hover {
+    background-color: var(--primary-color-dark);
+    color: white;
+    transform: translateY(-3px);
+}
+
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 0 0 rgba(247, 85, 155, 0.384); }
+  50% { box-shadow: 0 0 20px 5px rgba(247, 85, 155, 0.659); }
+  100% { box-shadow: 0 0 0 0 rgba(247, 85, 155, 0.447); }
+}
+
+/* HOME PAGE IMAGE */
+.image {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.image img {
+    max-width: 350px;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+}
+
+/* =========================================
+   NEW CONTACT PAGE STYLES
+   ========================================= */
+
+/* The Glass Card Container (Right Side) */
+.contact-glass-card {
+    /* Using a darker glass effect to stand out */
+    background: rgba(29, 29, 29, 0.6); 
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+.contact-glass-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+}
+
+/* Contact List Items (Email/Phone) */
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1rem 1.5rem;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.contact-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--primary-color);
+    transform: translateX(5px);
+}
+
+.icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(255, 121, 199, 0.4);
+    flex-shrink: 0; /* Prevents icon from shrinking on small screens */
+}
+
+.icon-box i {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* Keeps text inside box */
+}
+
+.contact-text span {
+    font-size: 0.85rem;
+    color: #bbb;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.2rem;
+}
+
+.contact-text a {
+    font-size: 1.1rem;
+    color: white;
+    font-weight: 600;
+    transition: color 0.3s;
+    word-break: break-all; /* Prevents long emails from breaking layout */
+}
+
+.contact-text a:hover {
+    color: var(--primary-color);
+}
+
+/* Divider Line */
+.divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    width: 100%;
+    margin: 0.5rem 0;
+}
+
+/* Social Media Section */
+.social-section {
+    text-align: center;
+}
+
+.social-section p {
+    color: #ccc;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.social-link {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.social-link i {
+    font-size: 1.4rem;
+    color: white;
+}
+
+.social-link:hover {
+    background: var(--primary-color);
+    box-shadow: 0 0 15px var(--primary-color);
+    transform: translateY(-3px) scale(1.1);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN (Mobile)
+   ========================================= */
+
+@media (width < 750px) {
+    /* NAVIGATION MOBILE */
+    nav .checkbox {
+        display: block;
+    }
+
+    ul {
+        position: absolute;
+        width: 100%;
+        height: calc(100vh - 85px);
+        left: -100%;
+        top: 85px;
+        background-color: var(--extra-light);
+        flex-direction: column;
+        justify-content: center;
+        gap: 3rem;
+    }
+
+    nav #check:checked ~ ul {
+        left: 0;
+    }
+
+    ul li a {
+        font-size: 1.25rem;
+    }
+
+    /* SECTION LAYOUT MOBILE */
+    .section-container {
+        padding: 8rem 1rem 5rem 1rem; /* More top padding for mobile */
+        text-align: center;
+        grid-template-columns: repeat(1, 1fr); /* Stacks items vertically */
+    }
+
+    .image {
+        grid-area: 1 / 1 / 2 / 2; /* Ensures image/card stays visible */
+    }
+
+    .image img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .action-btn {
+        margin: auto;
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .action-btn button, .action-btn a {
+        width: 100%;
+    }
+
+    /* CONTACT CARD MOBILE ADJUSTMENTS */
+    .contact-glass-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .contact-item {
+        padding: 1rem;
+        gap: 1rem;
+    }
+    
+    .contact-text a {
+        font-size: 1rem;
+    }
+}

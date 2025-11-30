@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="stylesProject.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="login.html">Trishia.</a>
+                </div>
+                <label for="check" class="checkbox">
+                    <i class="ri-menu-line"></i>
+                </label>
+                <input type="checkbox" name="check" id="check">
+                <ul>
+                    <li><a href="index2.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="project.html" class="active">Projects</a></li>
+                    <li><a href="labs.html">Labs</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="projects" class="proj-section">
+    <h2 class="proj-title">Featured Projects</h2>
+
+    <div class="proj-container">
+
+        <!-- PROJECT CARD 1 -->
+        <div class="proj-card">
+            <div class="proj-inner">
+
+                <!-- FRONT SIDE -->
+                <div class="proj-front">
+                    <span class="proj-tag">Forms</span>
+                    <h3>Job Application Form</h3>
+                    <p>A job application interface that features clean UI styling and input validation.</p>
+                    <div class="tech-badges">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <!-- BACK SIDE -->
+                <div class="proj-back">
+                    <h3>More Details</h3>
+                    <p>Demonstrates proper use of input types, labels, and layout structure for data collection.</p>
+                    <a href="job-form.html" class="proj-btn" style="margin-bottom: 5px;">Live Demo →</a>
+                    <a href="https://github.com/gabtrishia/JOBFORM" target="_blank" class="proj-btn">Source Code →</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- PROJECT CARD 2 -->
+        <div class="proj-card">
+            <div class="proj-inner">
+
+                <div class="proj-front">
+                    <span class="proj-tag">Console Game</span>
+                    <h3>BeABiliionaire Game</h3>
+                    <p>Answer 10 questions correctly to become a billionaire in a blink.</p>
+                    <div class="tech-badges">
+                        <span>JavaScript</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+
+                <div class="proj-back">
+                    <h3>More Details</h3>
+                    <p>Developed in PyCharm and IntelliJ IDEA with OOP Principles.</p>
+                    <a href="https://github.com/gabtrishia/BILLIONAIRE-GAME" target="_blank" class="proj-btn">Source Code →</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- PROJECT CARD 3 -->
+        <div class="proj-card">
+            <div class="proj-inner">
+
+                <div class="proj-front">
+                    <span class="proj-tag">Portfolio</span>
+                    <h3>Personal Portfolio</h3>
+                    <p>Showcasing skills, education, gallery, and project experience.</p>
+                    <div class="tech-badges">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+                </div>
+
+
+                <!--LINK PROJECT AFTER -->
+                <div class="proj-back">
+                    <h3>More Details</h3>
+                    <p>Modern UI/UX, animations, mobile-first, and optimized loading.</p>
+                    <a href="index2.html" class="proj-btn" style="margin-bottom: 5px;">Live Demo →</a>
+                    <a href="#" target="_blank" class="proj-btn">Source Code →</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <script>
+    // This forces an immediate redirect if not logged in
+    if (!checkLoginState()) {
+        window.location.href = 'login.html'; 
+    }
+
+    const projectCards = document.querySelectorAll('.proj-card');
+
+    projectCards.forEach(card => {
+        card.addEventListener('click', function(event) {
+            if (event.target.closest('a') || event.target.closest('button')) {
+                return;
+            }
+            
+            card.classList.toggle('is-flipped');
+        });
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labs</title> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stylesLabs.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="login.html">Trishia.</a>
+                </div>
+                <label for="check" class="checkbox">
+                    <i class="ri-menu-line"></i>
+                </label>
+                <input type="checkbox" name="check" id="check">
+                <ul>
+                    <li><a href="index2.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="project.html">Projects</a></li>
+                    <li><a href="labs.html" class="active">Labs</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+     <section id="labs" class="labs-section">
+      <div class="lab-container">
+          
+          <div class="lab-card">
+              <h3 class="lab-title">Java Console Calculator</h3>
+              <p class="lab-description">
+                  A robust command-line calculator developed in Java that uses the `Scanner` class and `switch` statements to handle input, operators, and essential error checking.
+              </p>
+              <div class="lab-actions">
+                  <a href="https://github.com/gabtrishia/JavaConsoleCalculator" class="action-btn-code" target="_blank">View Code</a>
+              </div>
+          </div>
+
+          <div class="lab-card">
+              <h3 class="lab-title">Basic Python Calculator</h3>
+              <p class="lab-description">
+                  A command-line calculator built in Python demonstrating basic arithmetic, modulus operations, and essential error checking for division by zero using Python's `match` structure.
+              </p>
+              <div class="lab-actions">
+                  <a href="https://github.com/gabtrishia/PythonConsoleCalculator" class="action-btn-code" target="_blank">View Code</a>
+              </div>
+          </div>
+
+          <div class="lab-card">
+              <h3 class="lab-title">Java Grade Evaluator</h3>
+              <p class="lab-description">
+                  A Java program that demonstrates the use of **`if-else`** conditional statements and input handling to process a student's grade and determine their passing status and honors eligibility.
+              </p>
+              <div class="lab-actions">
+                  <a href="https://github.com/gabtrishia/JavaGradeEvaluator" class="action-btn-code" target="_blank">View Code</a>
+              </div>
+          </div>
+
+          <div class="lab-card">
+              <h3 class="lab-title">ChemCheese Gas Laws</h3>
+              <p class="lab-description">
+                  A content-focused web page detailing fundamental Gas Laws (Boyle's, Charles', Ideal Gas Law), showcasing ability to structure complex content and integrate external media (YouTube embeds).
+              </p>
+              <div class="lab-actions">
+                  <a href="cc-gas-laws.html" class="action-btn-demo" target="_blank">View Demo</a>
+                  <a href="https://github.com/gabtrishia/ChemCheese" class="action-btn-code" target="_blank">View Code</a>
+              </div>
+          </div>
+
+          <div class="lab-card">
+              <h3 class="lab-title">Product Class Definition (OOP)</h3>
+              <p class="lab-description">
+                  An introductory OOP lab that defines a basic `Product` class with essential properties (name, item code, price, stock) and a method to display details.
+              </p>
+              <div class="lab-actions">
+                  <a href="https://github.com/gabtrishia/Product" class="action-btn-code" target="_blank">View Code</a>
+              </div>
+          </div>
+          
+          <div class="lab-card">
+              <h3 class="lab-title">Modern Blog Post Card</h3>
+              <p class="lab-description">
+                  A reusable front-end component demonstrating modern HTML structure, semantic elements, and clean CSS styling for a responsive and visually appealing blog entry.
+              </p>
+              <div class="lab-actions">
+                  <a href="blog-post-card.html" class="action-btn-demo" target="_blank">View Demo</a>
+                  <a href="https://github.com/gabtrishia/BlogPostCard" class="action-btn-code" target="_blank">View Code</a>
+              </div>
+          </div>
+          
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <script>
+    // This forces an immediate redirect if not logged in
+    if (!checkLoginState()) {
+        window.location.href = 'login.html'; 
+    }
+    </script>
+
+</body>
+</html>

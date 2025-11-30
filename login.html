@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trishia - Login</title>
+    <link rel="stylesheet" href="styles2.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="login.html" id="logo-link">Trishia.</a> 
+                </div>
+                <label for="check" class="checkbox">
+                    <i class="ri-menu-line"></i>
+                </label>
+                <input type="checkbox" name="check" id="check">
+                
+                <ul id="nav-links">
+                    </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="login" class="section auth-section">
+        <div class="section-container auth-container">
+            <div class="auth-form-content">
+                <h2 class="auth-title">Welcome Back!</h2>
+                <p class="auth-subtitle">Log in to view your projects and labs.</p>
+                <form id="login-form">
+                    <div class="input-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <div class="action-btn">
+                        <button type="submit" class="contact login-btn">Log In</button>
+                    </div>
+                </form>
+                <p class="auth-footer">Don't have an account? <a href="signup.html">Sign Up</a></p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    
+    <script>
+        document.getElementById('login-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            logInUser(); 
+        });
+    </script>
+</body>
+</html>
